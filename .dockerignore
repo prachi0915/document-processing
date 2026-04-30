@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Environment
+.env*
+!.env.example
+
+# Files
+minio.exe
+minio_new.exe
+*.log
+minio-data/
+
+# Alembic
+alembic/versions/*.pyc
+
+# Docker
+Dockerfile*
+docker-compose.yml
+.dockerignore
+
+# Frontend
+frontend/
